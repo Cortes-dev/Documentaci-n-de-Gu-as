@@ -18,14 +18,14 @@ Cada archivo `.md` es una guía independiente, pensada para que cualquier person
 
 ## Índice de Guías
 
-- [Docker.md](Docker.md): Guía sobre el uso de Docker, instalación, comandos básicos, ejemplos y ejercicios prácticos.
 - [Git.md](Git.md): Guía de uso de Git, desde lo más básico hasta avanzado, con ejercicios y buenas prácticas.
-- [Laravel.md](Laravel.md): Guía para principiantes sobre Laravel, instalación, estructura de proyectos, ejemplos de páginas y APIs.
+- [gitignore.md](gitignore.md): Explicación y ejemplos de uso del archivo .gitignore.
 - [JavaScript_principiante.md](javascript_principiante.md): Guía para principiantes sobre JavaScript, sintaxis básica, funciones, ejercicios y ejemplos prácticos.
 - [JavaScript_intermedio.md](javascript_intermedio.md): Conceptos intermedios de JavaScript, arrays, objetos, DOM y ejercicios.
 - [JavaScript_avanzado.md](javascript_avanzado.md): Temas avanzados de JavaScript, asincronía, clases, módulos y ejercicios.
 - [PHP.md](PHP.md): Guía completa de PHP, variables, tipos de datos, formularios, ejemplos y ejercicios.
-- [gitignore.md](gitignore.md): Explicación y ejemplos de uso del archivo .gitignore.
+- [Laravel.md](Laravel.md): Guía para principiantes sobre Laravel, instalación, estructura de proyectos, ejemplos de páginas y APIs.
+- [Docker.md](Docker.md): Guía sobre el uso de Docker, instalación, comandos básicos, ejemplos y ejercicios prácticos.
 
 ---
 
